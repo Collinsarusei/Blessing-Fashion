@@ -1,0 +1,335 @@
+{
+  "//": [
+    "DESIGN PREVIEW ONLY. Reference images from /inspiration shown in place of the generated placeholders, so the site can be judged with real photography.",
+    "They are NOT Blessing's work (designer campaigns, stock and AI images) and must not be published. They carry a PLACEHOLDER label while showSetupHints is true (src/config/business.ts), and a real photograph processed with `npm run photos` always replaces them.",
+    "Set enabled to false (or delete this file's entries) before launch. Convert with `npm run preview-images`.",
+    "Per slot: file (in /inspiration), position (CSS object-position: the focal point the editorial crop keeps), alt (describes what the image actually shows); lookbook looks also take title and description, the caption shown while the preview image is in use."
+  ],
+  "enabled": true,
+  "source": "inspiration",
+  "slots": {
+    "hero-main": {
+      "file": "collection16.jpeg",
+      "position": "46% 30%",
+      "alt": "A bride in an ivory off-shoulder lace gown lifting a sheer veil, seated against dark oxblood drapes"
+    },
+    "founder-portrait": {
+      "file": "atelier1.jpeg",
+      "position": "38% 50%",
+      "alt": "Hands guiding ivory cloth beneath the needle of a sewing machine"
+    },
+    "atelier-table": {
+      "file": "atelier2.jpeg",
+      "position": "50% 45%",
+      "alt": "A dressmaker marking style lines on a black dress form at the studio table"
+    },
+    "atelier-pinning": {
+      "file": "atelier11.jpeg",
+      "position": "48% 50%",
+      "alt": "A designer measuring a dress form, fashion sketches pinned to the wall behind"
+    },
+    "atelier-chalk": {
+      "file": "atelier3.jpeg",
+      "position": "30% 50%",
+      "alt": "Shears cutting through black cloth beside a yellow tape measure"
+    },
+    "detail-tape": {
+      "file": "atelier10.jpeg",
+      "position": "55% 50%",
+      "alt": "A tape measure, tailoring shears and a spool of thread on gold-striped cloth"
+    },
+    "detail-needle": {
+      "file": "atelier7.jpeg",
+      "position": "48% 50%",
+      "alt": "A sewing machine needle stitching dark cloth in warm light"
+    },
+    "detail-bolts": {
+      "file": "atelier4.jpeg",
+      "position": "50% 50%",
+      "alt": "Black-and-white close-up of hands feeding brocade through a sewing machine"
+    },
+    "detail-beading": {
+      "file": "hero8.jpeg",
+      "position": "50% 75%",
+      "alt": "An ivory draped off-shoulder bodice fastened with a gilded floral brooch"
+    },
+    "detail-scissors": {
+      "file": "hero2.jpeg",
+      "position": "50% 70%",
+      "alt": "A white ostrich-feather stole wrapped over an ivory gown"
+    },
+    "service-bridal": {
+      "file": "hero13.jpeg",
+      "position": "50% 30%",
+      "alt": "A bride in an ivory draped gown with a sheer floor-length cape and veil"
+    },
+    "service-evening": {
+      "file": "collection10.jpeg",
+      "position": "50% 30%",
+      "alt": "A red evening gown with a lace bodice, high slit and long train"
+    },
+    "service-traditional": {
+      "file": "collection12.jpeg",
+      "position": "50% 35%",
+      "alt": "A fitted gown in blue African print with sculpted puff sleeves"
+    },
+    "service-everyday": {
+      "file": "hero7.jpeg",
+      "position": "50% 30%",
+      "alt": "A champagne satin slip dress with a cowl neckline"
+    },
+    "service-menswear": {
+      "file": "male6.jpeg",
+      "position": "50% 35%",
+      "alt": "A man in a brown double-breasted suit standing in a book-lined room"
+    },
+    "process-consultation": {
+      "file": "atelier5.jpeg",
+      "position": "45% 50%",
+      "alt": "Two designers measuring ivory dress forms and taking notes"
+    },
+    "process-design": {
+      "file": "collection11.jpeg",
+      "position": "50% 40%",
+      "alt": "A silver sequinned column gown with a pale blue drape, among dress forms in a studio"
+    },
+    "process-measure": {
+      "file": "atelier8.jpeg",
+      "position": "60% 50%",
+      "alt": "A dressmaker measuring a bodice on a dress form in a busy workroom"
+    },
+    "process-fitting": {
+      "file": "atelier14.jpeg",
+      "position": "50% 55%",
+      "alt": "A tailor measuring the back of a green gown on a dress form"
+    },
+    "process-reveal": {
+      "file": "hero3.jpeg",
+      "position": "50% 40%",
+      "alt": "A black taffeta ball gown with a feather wrap against a stormy backdrop"
+    },
+    "interlude-cloth": {
+      "file": "atelier13.jpeg",
+      "position": "50% 50%",
+      "alt": "Close-up of hands guiding dark cloth under a sewing machine needle"
+    },
+    "booking-studio": {
+      "file": "atelier12.jpeg",
+      "position": "50% 50%",
+      "alt": "A dressmaking workroom with a grey tulle skirt on a dress form"
+    },
+    "client-01": {
+      "file": "hero15.jpeg",
+      "position": "50% 80%",
+      "alt": "Detail of a sculpted ivory gown"
+    },
+    "client-02": {
+      "file": "collection17.jpeg",
+      "position": "50% 95%",
+      "alt": "Detail of a blue sequinned mermaid hem"
+    },
+    "client-03": {
+      "file": "hero12.jpeg",
+      "position": "50% 95%",
+      "alt": "Detail of a white ostrich-feather mermaid gown"
+    },
+    "client-04": {
+      "file": "hero1.jpeg",
+      "position": "50% 95%",
+      "alt": "Detail of a peach satin gown sweeping across the floor"
+    },
+    "menu-story": {
+      "file": "hero6.jpeg",
+      "position": "50% 40%",
+      "alt": "A woman in a black satin gown with a high slit in a gilded corridor"
+    },
+    "menu-atelier": {
+      "file": "hero11.jpeg",
+      "position": "62% 40%",
+      "alt": "A woman in a champagne satin halter gown leaning on a bar"
+    },
+    "menu-services": {
+      "file": "hero9.jpeg",
+      "position": "50% 40%",
+      "alt": "A woman in a structured ivory tulle ball gown against a pale mint backdrop"
+    },
+    "menu-collection": {
+      "file": "collection8.jpeg",
+      "position": "50% 40%",
+      "alt": "A navy gown with sheer sleeves in a tiled Moorish room"
+    },
+    "menu-process": {
+      "file": "hero4.jpeg",
+      "position": "66% 40%",
+      "alt": "A bride with a long satin train in a gilded salon"
+    },
+    "menu-testimonials": {
+      "file": "collection2.jpeg",
+      "position": "50% 40%",
+      "alt": "A bride in a tulle ball gown with a long veil"
+    },
+    "menu-book": {
+      "file": "hero14.jpeg",
+      "position": "50% 50%",
+      "alt": "A woman in a black slit gown standing between gilded doors"
+    },
+    "menu-contact": {
+      "file": "collection5.jpeg",
+      "position": "50% 50%",
+      "alt": "An ivory ball gown on a photographic studio set"
+    },
+    "bridal-gown-01": {
+      "file": "collection20.jpeg",
+      "position": "50% 45%",
+      "alt": "A ruffled ivory tulle ball gown with a cathedral veil against dark drapes",
+      "title": "Ruffled tulle ball gown",
+      "description": "An off-shoulder bodice of gathered satin opens into a cloud of ruffled tulle, worn with a cathedral-length veil."
+    },
+    "custom-dress-01": {
+      "file": "collection6.jpeg",
+      "position": "50% 40%",
+      "alt": "A pale blue one-shoulder mermaid dress in a panelled salon",
+      "title": "One-shoulder mermaid dress",
+      "description": "Powder-blue crepe with a sculpted bow at the shoulder; the column flares only below the knee."
+    },
+    "african-fashion-01": {
+      "file": "collection7.jpeg",
+      "position": "50% 35%",
+      "alt": "A dress in green and gold African print with ruffled sleeves and a red headwrap",
+      "title": "Ruffle-sleeve print dress",
+      "description": "Green and gold African print with tiered ruffle sleeves, styled with a red headwrap."
+    },
+    "alterations-01": {
+      "file": "atelier9.jpeg",
+      "position": "40% 50%",
+      "alt": "Black-and-white photograph of a bodice being measured on a dress form",
+      "title": "On the dress form",
+      "description": "A bodice measured and refined on the form, where a garment is taken in, let out or reshaped."
+    },
+    "custom-dress-02": {
+      "file": "collection3.jpeg",
+      "position": "50% 30%",
+      "alt": "A blush beaded gown with a sheer draped neckline",
+      "title": "Beaded blush gown",
+      "description": "A blush gown with an allover beaded bodice and a sheer, draped neckline."
+    },
+    "african-fashion-02": {
+      "file": "collection1.jpeg",
+      "position": "50% 50%",
+      "alt": "A mermaid gown in teal and orange African print in a rose garden",
+      "title": "Print mermaid gown",
+      "description": "Teal and orange African print shaped into a fitted mermaid gown with a sweeping hem."
+    },
+    "occasion-01": {
+      "file": "collection14.jpeg",
+      "position": "50% 40%",
+      "alt": "A black sequinned column gown with a high slit in a pink salon",
+      "title": "Sequinned column gown",
+      "description": "Black sequins in one clean line from shoulder to floor, opened by a high slit."
+    },
+    "custom-dress-03": {
+      "file": "collection18.jpeg",
+      "position": "50% 40%",
+      "alt": "An off-shoulder floral dress with puff sleeves before green velvet curtains",
+      "title": "Off-shoulder floral dress",
+      "description": "A floral print with puff sleeves and an off-shoulder neckline."
+    },
+    "african-fashion-03": {
+      "file": "collection15.jpeg",
+      "position": "40% 45%",
+      "alt": "A ruffled high-low gown in yellow and black African print on a balcony at sunset",
+      "title": "High-low print gown",
+      "description": "Yellow and black African print in tiered ruffles, short at the front and sweeping at the back."
+    },
+    "bridal-gown-02": {
+      "file": "collection13.jpeg",
+      "position": "50% 40%",
+      "alt": "An ivory off-shoulder bridal gown with a sweeping tulle train",
+      "title": "Off-shoulder bridal gown",
+      "description": "An ivory off-shoulder bodice with a sweeping tulle train."
+    },
+    "service-alterations": {
+      "file": "atelier6.jpeg",
+      "position": "58% 45%",
+      "alt": "A tailor in a navy suit adjusting ivory garments on dress forms"
+    },
+    "casual-wear-01": {
+      "file": "male3.jpeg",
+      "position": "50% 30%",
+      "alt": "A man in an ivory linen suit and open-collared shirt beneath palm trees",
+      "title": "Ivory linen suit",
+      "description": "An unstructured linen suit worn open over a linen shirt: tailoring made for warm days."
+    },
+    "casual-wear-02": {
+      "file": "male5.jpeg",
+      "position": "50% 40%",
+      "alt": "A man in a navy blazer, black roll-neck and wide stone trousers, seated",
+      "title": "Relaxed tailoring",
+      "description": "A navy blazer over a black roll-neck, worn with wide stone trousers."
+    },
+    "bridal-party-01": {
+      "file": "male4.jpeg",
+      "position": "50% 30%",
+      "alt": "A groom in a black tuxedo and bow tie with ivory roses pinned from the lapel",
+      "title": "The groom's tuxedo",
+      "description": "Black tuxedo with satin lapels and bow tie, a cascade of ivory roses pinned from the lapel."
+    },
+    "occasion-02": {
+      "file": "collection19.jpeg",
+      "position": "50% 35%",
+      "alt": "A one-shoulder gown of black lace over a nude lining, on a white staircase",
+      "title": "Lace evening gown",
+      "description": "Black lace over a nude lining, cut on one shoulder and opened with a side slit."
+    },
+    "menswear-01": {
+      "file": "male1.jpeg",
+      "position": "50% 35%",
+      "alt": "A man in a black dinner suit with an ivory-edged lapel, white shirt and tie",
+      "title": "Dinner suit, ivory-edged lapel",
+      "description": "A black single-breasted dinner suit, the lapel traced in ivory, worn with a white shirt and tie."
+    },
+    "menswear-02": {
+      "file": "male2.jpeg",
+      "position": "50% 30%",
+      "alt": "A man in a red mandarin-collar suit with a black and gold African-print front panel",
+      "title": "Red suit, print panel",
+      "description": "A mandarin-collar suit in red, its asymmetric front panel cut from black and gold African print and closed with gold buttons."
+    },
+    "african-fashion-04": {
+      "file": "male7.jpg",
+      "position": "50% 30%",
+      "alt": "A man in a green senator suit with a printed front panel, holding a cane",
+      "title": "Senator suit with print panel",
+      "description": "Mint-green suiting with a woven-print front panel and gold buttons, a mandarin collar and straight trousers."
+    },
+    "african-fashion-05": {
+      "file": "male8.jpg",
+      "position": "50% 25%",
+      "alt": "A man in a brown senator jacket with a mandarin collar and patterned pocket square",
+      "title": "Brown senator jacket",
+      "description": "A chocolate mandarin-collar jacket with a concealed placket, stitched flap pockets and a patterned pocket square."
+    },
+    "african-fashion-06": {
+      "file": "outfit1.jpg",
+      "position": "50% 50%",
+      "alt": "A cream short-sleeved senator top with pleated panel and black buttons, beside matching trousers",
+      "title": "Two-piece senator set",
+      "description": "A cream short-sleeve top with a pleated front panel and black buttons, paired with matching trousers."
+    },
+    "menswear-03": {
+      "file": "male10.jpg",
+      "position": "50% 30%",
+      "alt": "A man in a white mandarin-collar suit fastened with metal clasps",
+      "title": "Mandarin-collar suit",
+      "description": "White suiting with a stand collar, an asymmetric front and four silver clasp fastenings."
+    }
+  },
+  "spare": {
+    "hero5.jpeg": "Unused: repeats the sculpted-ivory look already shown",
+    "hero10.jpeg": "Unused: carries a magazine watermark",
+    "collection4.jpeg": "Unused: too small (512px) for any slot",
+    "collection9.jpeg": "Unused: repeats the tiered-bridal look already shown",
+    "male9.jpg": "Unused: small (375px) and carries a shop badge",
+    "outfit2.jpg": "Unused: another label's name is printed on the mannequin"
+  }
+}

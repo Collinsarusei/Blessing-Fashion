@@ -1,0 +1,362 @@
+{
+  "categories": [
+    {
+      "id": "bridal-party",
+      "label": "Bridal Party",
+      "description": "Flower-girl and young bridesmaid dresses, made to match the wedding."
+    },
+    {
+      "id": "custom-dresses",
+      "label": "Custom Dresses",
+      "description": "Dresses designed from a first conversation and cut to your own pattern."
+    },
+    {
+      "id": "bridal-occasion",
+      "label": "Bridal & Occasion Wear",
+      "description": "Gowns and occasion pieces for weddings, galas and the days that matter most."
+    },
+    {
+      "id": "african-fashion",
+      "label": "African Fashion",
+      "description": "Contemporary silhouettes in African prints and heritage cloth."
+    },
+    {
+      "id": "menswear",
+      "label": "Menswear & Suiting",
+      "description": "Suits, tuxedos and traditional menswear, cut to the shoulder."
+    },
+    {
+      "id": "casual-wear",
+      "label": "Casual Wear",
+      "description": "Everyday pieces with the fit and finish of tailoring."
+    },
+    {
+      "id": "alterations",
+      "label": "Alterations",
+      "description": "Refitting, repairing and restyling garments you already own."
+    }
+  ],
+  "items": [
+    {
+      "photo": "flower-girl-01",
+      "category": "bridal-party",
+      "title": "Red butterfly gown",
+      "description": "A red flower-girl ball gown: a ruffled tulle neckline, a smooth satin bodice and a full skirt covered in butterfly appliqués."
+    },
+    {
+      "photo": "flower-girl-02",
+      "category": "bridal-party",
+      "title": "White butterfly gown",
+      "description": "A white flower-girl gown with a frothy tulle collar, a sequinned lace bodice and a butterfly-strewn tulle skirt."
+    },
+    {
+      "photo": "flower-girl-03",
+      "category": "bridal-party",
+      "title": "Red and gold embroidered gown",
+      "description": "A red satin bodice beneath a ruffled tulle neckline, over a tulle skirt embroidered with gold leaves."
+    },
+    {
+      "photo": "flower-girl-04",
+      "category": "bridal-party",
+      "title": "Matching pink satin dresses",
+      "description": "A pair of pink satin dresses for two flower girls: pearl-beaded bodices, bows at the shoulder and crystal waistbands."
+    },
+    {
+      "photo": "bridal-gown-01",
+      "category": "bridal-occasion",
+      "title": "Bridal gown, full length",
+      "description": "Placeholder image. Replace with a customer-approved photograph of a finished bridal gown, worn or on a dress form, and describe its silhouette, cloth and finishing here.",
+      "ratio": "2:3",
+      "placeholderArt": {
+        "figures": [
+          "gown"
+        ],
+        "fabric": "ivory",
+        "backdrop": "linen"
+      }
+    },
+    {
+      "photo": "african-fashion-04",
+      "category": "african-fashion",
+      "title": "Senator suit with print panel",
+      "description": "Placeholder image. Replace with a photograph of menswear in African print and name the cloth.",
+      "ratio": "2:3",
+      "placeholderArt": {
+        "figures": [
+          "column"
+        ],
+        "fabric": "moss",
+        "backdrop": "ivory"
+      }
+    },
+    {
+      "photo": "custom-dress-01",
+      "category": "custom-dresses",
+      "title": "Midi dress, cut to measure",
+      "description": "Placeholder image. Replace with a photograph of a made-to-measure dress and a short note on the design and the fitting.",
+      "ratio": "4:5",
+      "placeholderArt": {
+        "figures": [
+          "dress"
+        ],
+        "fabric": "wine",
+        "backdrop": "rose"
+      }
+    },
+    {
+      "photo": "african-fashion-01",
+      "category": "african-fashion",
+      "title": "Peplum dress in African print",
+      "description": "Placeholder image. Replace with a photograph of a finished piece in African print or heritage cloth, and name the cloth and its origin here.",
+      "ratio": "3:4",
+      "placeholderArt": {
+        "figures": [
+          "peplum"
+        ],
+        "fabric": "ankara",
+        "backdrop": "sand"
+      }
+    },
+    {
+      "photo": "menswear-01",
+      "category": "menswear",
+      "title": "Dinner suit, cut to measure",
+      "description": "Placeholder image. Replace with a photograph of a finished suit or tuxedo and describe the cloth, lapel and fit.",
+      "ratio": "2:3",
+      "placeholderArt": {
+        "figures": [
+          "column"
+        ],
+        "fabric": "ink",
+        "backdrop": "ivory"
+      }
+    },
+    {
+      "photo": "casual-wear-01",
+      "category": "casual-wear",
+      "title": "Shirt and wide trousers",
+      "description": "Placeholder image. Replace with a photograph of tailored everyday separates and describe the cloth and fit.",
+      "ratio": "4:5",
+      "placeholderArt": {
+        "figures": [
+          "set"
+        ],
+        "fabric": "champagne",
+        "fabric2": "ink",
+        "backdrop": "ivory"
+      }
+    },
+    {
+      "photo": "bridal-party-01",
+      "category": "bridal-occasion",
+      "title": "Bridal party, coordinated looks",
+      "description": "Placeholder image. A wide photograph suits a bridal party or group order. Replace with an approved group photograph and describe the palette and the pieces.",
+      "ratio": "16:9",
+      "placeholderArt": {
+        "figures": [
+          "column",
+          "gown",
+          "column"
+        ],
+        "fabric": "rose",
+        "fabric2": "ivory",
+        "backdrop": "linen"
+      }
+    },
+    {
+      "photo": "african-fashion-05",
+      "category": "african-fashion",
+      "title": "Senator jacket",
+      "description": "Placeholder image. Replace with a photograph of a senator or kaftan style and describe the cut.",
+      "ratio": "2:3",
+      "placeholderArt": {
+        "figures": [
+          "column"
+        ],
+        "fabric": "sand",
+        "backdrop": "linen"
+      }
+    },
+    {
+      "photo": "alterations-01",
+      "category": "alterations",
+      "title": "Hem alteration, pinned",
+      "description": "Placeholder image. Replace with a photograph of an alteration in progress or a before-and-after, and note what was changed.",
+      "ratio": "2:3",
+      "placeholderArt": {
+        "figures": [
+          "alteration"
+        ],
+        "fabric": "champagne",
+        "backdrop": "linen"
+      }
+    },
+    {
+      "photo": "custom-dress-02",
+      "category": "custom-dresses",
+      "title": "Bodice detail",
+      "description": "Placeholder image. Close-up photographs show the craft: replace with a detail of a neckline, seam or hand finishing and describe the technique.",
+      "ratio": "1:1",
+      "placeholderArt": {
+        "figures": [
+          "dress"
+        ],
+        "fabric": "champagne",
+        "backdrop": "ivory",
+        "zoom": 2.6,
+        "focus": [
+          50,
+          34
+        ]
+      }
+    },
+    {
+      "photo": "african-fashion-02",
+      "category": "african-fashion",
+      "title": "Evening gown in printed cloth",
+      "description": "Placeholder image. Replace with a photograph of an occasion piece in African print and describe the cloth and silhouette.",
+      "ratio": "2:3",
+      "placeholderArt": {
+        "figures": [
+          "column"
+        ],
+        "fabric": "ankara-indigo",
+        "backdrop": "charcoal"
+      }
+    },
+    {
+      "photo": "menswear-02",
+      "category": "menswear",
+      "title": "Suit with African print",
+      "description": "Placeholder image. Replace with a photograph of menswear in African print and name the cloth.",
+      "ratio": "2:3",
+      "placeholderArt": {
+        "figures": [
+          "column"
+        ],
+        "fabric": "ankara",
+        "backdrop": "charcoal"
+      }
+    },
+    {
+      "photo": "occasion-01",
+      "category": "bridal-occasion",
+      "title": "Evening column dress",
+      "description": "Placeholder image. Replace with a photograph of an evening or occasion dress and describe the cloth and construction.",
+      "ratio": "3:4",
+      "placeholderArt": {
+        "figures": [
+          "column"
+        ],
+        "fabric": "ink",
+        "backdrop": "charcoal"
+      }
+    },
+    {
+      "photo": "african-fashion-06",
+      "category": "african-fashion",
+      "title": "Two-piece senator set",
+      "description": "Placeholder image. Replace with a photograph of a finished two-piece set and describe the detailing.",
+      "ratio": "1:1",
+      "placeholderArt": {
+        "figures": [
+          "set"
+        ],
+        "fabric": "champagne",
+        "fabric2": "champagne",
+        "backdrop": "sand"
+      }
+    },
+    {
+      "photo": "casual-wear-02",
+      "category": "casual-wear",
+      "title": "Everyday separates",
+      "description": "Placeholder image. A landscape photograph works well for two or more pieces together. Replace with an approved photograph and describe each piece.",
+      "ratio": "3:2",
+      "placeholderArt": {
+        "figures": [
+          "dress",
+          "set"
+        ],
+        "fabric": "sand",
+        "fabric2": "ink",
+        "backdrop": "ivory"
+      }
+    },
+    {
+      "photo": "occasion-02",
+      "category": "bridal-occasion",
+      "title": "Lace evening gown",
+      "description": "Placeholder image. Replace with a photograph of an evening gown and describe the lace, lining and cut.",
+      "ratio": "2:3",
+      "placeholderArt": {
+        "figures": [
+          "column"
+        ],
+        "fabric": "ink",
+        "backdrop": "linen"
+      }
+    },
+    {
+      "photo": "menswear-03",
+      "category": "menswear",
+      "title": "Mandarin-collar suit",
+      "description": "Placeholder image. Replace with a photograph of a finished suit and describe the collar and fastening.",
+      "ratio": "2:3",
+      "placeholderArt": {
+        "figures": [
+          "column"
+        ],
+        "fabric": "ivory",
+        "backdrop": "linen"
+      }
+    },
+    {
+      "photo": "custom-dress-03",
+      "category": "custom-dresses",
+      "title": "Day dress with cap sleeves",
+      "description": "Placeholder image. Replace with a photograph of a custom day dress and a short note on the design.",
+      "ratio": "2:3",
+      "placeholderArt": {
+        "figures": [
+          "dress"
+        ],
+        "fabric": "moss",
+        "backdrop": "sage"
+      }
+    },
+    {
+      "photo": "african-fashion-03",
+      "category": "african-fashion",
+      "title": "Print and seam detail",
+      "description": "Placeholder image. Replace with a close-up showing how the print is matched across seams, and describe the cloth.",
+      "ratio": "4:5",
+      "placeholderArt": {
+        "figures": [
+          "peplum"
+        ],
+        "fabric": "ankara",
+        "backdrop": "sand",
+        "zoom": 2.2,
+        "focus": [
+          50,
+          50
+        ]
+      }
+    },
+    {
+      "photo": "bridal-gown-02",
+      "category": "bridal-occasion",
+      "title": "Reception gown",
+      "description": "Placeholder image. Replace with a photograph of a reception or second-look dress and describe its design.",
+      "ratio": "4:5",
+      "placeholderArt": {
+        "figures": [
+          "gown"
+        ],
+        "fabric": "champagne",
+        "backdrop": "rose"
+      }
+    }
+  ]
+}

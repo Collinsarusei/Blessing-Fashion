@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#29231f" />
+    <!-- Title, description, Open Graph, icons and the hero preload are injected from src/config/seo.json (see vite.config.ts) -->
+  </head>
+  <body>
+    <div id="root">
+      <!--
+        First frame, painted straight from the HTML before any JavaScript runs.
+        It matches the opening of the intro (src/components/layout/Preloader.tsx),
+        which replaces it seamlessly when the app starts.
+      -->
+      <div id="splash" aria-hidden="true" class="fixed inset-0 z-[90] flex items-center justify-center bg-ivory text-ink">
+        <div class="flex flex-col items-center gap-6">
+          <div class="relative h-28 w-28">
+            <span class="absolute inset-0 flex items-center justify-center overflow-hidden">
+              <span class="serif-italic block text-[4.25rem] leading-none">B</span>
+            </span>
+          </div>
+          <p class="label text-stone">Blessing · Fashions &amp; Tailoring</p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

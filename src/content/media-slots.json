@@ -1,0 +1,302 @@
+[
+  {
+    "id": "hero-main",
+    "ratio": "16:9",
+    "tone": "ink",
+    "size": 2400,
+    "position": "50% 35%",
+    "alt": "A woman in an ivory bespoke gown standing in warm window light",
+    "brief": "HERO. Full-bleed cinematic shot of the signature garment on a model. Window light, generous space above the subject for the wordmark. Shoot horizontal AND a vertical crop. Ideally a 6–10s video loop (see README)."
+  },
+  {
+    "id": "founder-portrait",
+    "ratio": "3:4",
+    "tone": "sand",
+    "alt": "Portrait of the founder of Blessing Fashions and Tailoring in the studio",
+    "brief": "Founder portrait. Environmental, at the cutting table or beside a dress form. Natural light, calm and confident."
+  },
+  {
+    "id": "atelier-table",
+    "ratio": "2:3",
+    "tone": "champagne",
+    "alt": "The founder cutting cloth at the atelier table",
+    "brief": "Atelier, tall. Founder at work at the cutting table, scissors through cloth, shot from slightly above."
+  },
+  {
+    "id": "atelier-pinning",
+    "ratio": "4:5",
+    "tone": "ivory",
+    "alt": "Hands pinning a bodice on a dress form",
+    "brief": "Atelier, overlapping image. Close-up of hands pinning a bodice on a dress form."
+  },
+  {
+    "id": "atelier-chalk",
+    "ratio": "1:1",
+    "tone": "sand",
+    "alt": "Tailor's chalk marks on fabric",
+    "brief": "Atelier, small detail. Tailor's chalk line on cloth, macro."
+  },
+  {
+    "id": "detail-tape",
+    "ratio": "4:5",
+    "tone": "champagne",
+    "alt": "A worn measuring tape draped over fabric",
+    "brief": "Detail strip. Measuring tape draped over fabric."
+  },
+  {
+    "id": "detail-needle",
+    "ratio": "1:1",
+    "tone": "ivory",
+    "alt": "Needle and thread passing through lace",
+    "brief": "Detail strip. Hand-stitching, needle through lace or silk."
+  },
+  {
+    "id": "detail-bolts",
+    "ratio": "3:2",
+    "tone": "rose",
+    "alt": "Bolts of fabric on studio shelves",
+    "brief": "Detail strip. Fabric bolts on shelves, colour and texture."
+  },
+  {
+    "id": "detail-beading",
+    "ratio": "4:5",
+    "tone": "sand",
+    "alt": "Hand-sewn beading on a bodice",
+    "brief": "Detail strip. Macro of beading or embroidery."
+  },
+  {
+    "id": "detail-scissors",
+    "ratio": "1:1",
+    "tone": "ink",
+    "alt": "Tailoring shears resting on cloth",
+    "brief": "Detail strip. Shears resting on cloth, moody light."
+  },
+  {
+    "id": "service-bridal",
+    "ratio": "3:4",
+    "tone": "ivory",
+    "alt": "Bridal gown in ivory lace",
+    "brief": "Service: Bridal. Best bridal gown, full-length or 3/4."
+  },
+  {
+    "id": "service-evening",
+    "ratio": "3:4",
+    "tone": "wine",
+    "alt": "Evening gown in deep wine silk",
+    "brief": "Service: Evening & Occasion. Evening or event look."
+  },
+  {
+    "id": "service-traditional",
+    "ratio": "3:4",
+    "tone": "moss",
+    "alt": "Traditional attire with rich patterned fabric",
+    "brief": "Service: Traditional & Cultural. A traditional or cultural garment."
+  },
+  {
+    "id": "service-everyday",
+    "ratio": "3:4",
+    "tone": "sand",
+    "alt": "Tailored everyday dress and workwear",
+    "brief": "Service: Everyday & Workwear. Tailored day dress, suit or two-piece."
+  },
+  {
+    "id": "service-menswear",
+    "ratio": "3:4",
+    "tone": "ink",
+    "alt": "Tailored menswear suit",
+    "brief": "Service: Menswear (remove if not offered). Tailored suit or traditional menswear."
+  },
+  {
+    "id": "service-alterations",
+    "ratio": "3:4",
+    "tone": "champagne",
+    "alt": "A garment being altered on a dress form",
+    "brief": "Service: Alterations & Restyling. Garment being refitted, pins, chalk."
+  },
+  {
+    "id": "process-consultation",
+    "ratio": "4:5",
+    "tone": "sand",
+    "alt": "A consultation over sketches and swatches",
+    "brief": "Process 1. Consultation, client and founder talking over a sketchbook."
+  },
+  {
+    "id": "process-design",
+    "ratio": "4:5",
+    "tone": "rose",
+    "alt": "Fabric swatches beside a fashion sketch",
+    "brief": "Process 2. Sketches and fabric swatches laid out."
+  },
+  {
+    "id": "process-measure",
+    "ratio": "4:5",
+    "tone": "champagne",
+    "alt": "Measurements being taken by hand",
+    "brief": "Process 3. Measuring tape in use (shoulders or waist)."
+  },
+  {
+    "id": "process-fitting",
+    "ratio": "4:5",
+    "tone": "ivory",
+    "alt": "A client at a fitting, the hem being pinned",
+    "brief": "Process 4. Fitting, pinning a hem in front of a mirror."
+  },
+  {
+    "id": "process-reveal",
+    "ratio": "4:5",
+    "tone": "ink",
+    "alt": "The finished garment revealed",
+    "brief": "Process 5. The reveal, client seeing themselves in the finished piece."
+  },
+  {
+    "id": "interlude-cloth",
+    "ratio": "21:9",
+    "tone": "ink",
+    "size": 2400,
+    "alt": "Silk falling in slow motion",
+    "brief": "Interlude. Macro of silk or lace, very cinematic. Video loop ideal."
+  },
+  {
+    "id": "client-01",
+    "ratio": "1:1",
+    "tone": "sand",
+    "alt": "Client portrait",
+    "brief": "Testimonial portrait 1 (with written consent)."
+  },
+  {
+    "id": "client-02",
+    "ratio": "1:1",
+    "tone": "rose",
+    "alt": "Client portrait",
+    "brief": "Testimonial portrait 2 (with written consent)."
+  },
+  {
+    "id": "client-03",
+    "ratio": "1:1",
+    "tone": "champagne",
+    "alt": "Client portrait",
+    "brief": "Testimonial portrait 3 (with written consent)."
+  },
+  {
+    "id": "client-04",
+    "ratio": "1:1",
+    "tone": "wine",
+    "alt": "Client portrait",
+    "brief": "Testimonial portrait 4 (with written consent)."
+  },
+  {
+    "id": "booking-studio",
+    "ratio": "4:5",
+    "tone": "ink",
+    "alt": "The fitting room at the studio",
+    "brief": "Booking section. The fitting room or studio interior, warm and inviting."
+  },
+  {
+    "id": "menu-story",
+    "ratio": "3:5",
+    "tone": "sand",
+    "alt": "A finished garment photographed in the studio",
+    "brief": "Menu image beside 'The Story' (desktop). Tall portrait, a signature garment."
+  },
+  {
+    "id": "menu-atelier",
+    "ratio": "3:5",
+    "tone": "champagne",
+    "alt": "A finished garment photographed in the studio",
+    "brief": "Menu image beside 'The Atelier'. Tall portrait."
+  },
+  {
+    "id": "menu-services",
+    "ratio": "3:5",
+    "tone": "ivory",
+    "alt": "A finished garment photographed in the studio",
+    "brief": "Menu image beside 'The Offering'. Tall portrait."
+  },
+  {
+    "id": "menu-collection",
+    "ratio": "3:5",
+    "tone": "ink",
+    "alt": "A finished garment photographed in the studio",
+    "brief": "Menu image beside 'The Lookbook'. Tall portrait."
+  },
+  {
+    "id": "menu-process",
+    "ratio": "3:5",
+    "tone": "rose",
+    "alt": "A finished garment photographed in the studio",
+    "brief": "Menu image beside 'The Process'. Tall portrait."
+  },
+  {
+    "id": "menu-testimonials",
+    "ratio": "3:5",
+    "tone": "ivory",
+    "alt": "A finished garment photographed in the studio",
+    "brief": "Menu image beside 'In Their Words'. Tall portrait."
+  },
+  {
+    "id": "menu-book",
+    "ratio": "3:5",
+    "tone": "wine",
+    "alt": "A finished garment photographed in the studio",
+    "brief": "Menu image beside 'Begin'. Tall portrait."
+  },
+  {
+    "id": "menu-contact",
+    "ratio": "3:5",
+    "tone": "sand",
+    "alt": "A finished garment photographed in the studio",
+    "brief": "Menu image beside 'Visit'. Tall portrait."
+  },
+  {
+    "id": "service-jewellery",
+    "ratio": "3:4",
+    "tone": "champagne",
+    "alt": "Gold bangles and rings resting on ivory satin",
+    "brief": "Service: Jewellery & Accessories. Pieces styled on cloth or a bust, warm light."
+  },
+  {
+    "id": "menu-jewellery",
+    "ratio": "3:5",
+    "tone": "sand",
+    "alt": "Gold bracelets displayed on a grey velvet stand",
+    "brief": "Menu image beside 'The Jewellery'. Tall portrait."
+  },
+  {
+    "id": "jewellery-01",
+    "ratio": "4:5",
+    "tone": "sand",
+    "alt": "Four layered gold necklaces with pear-shaped crystal drops on a black bust",
+    "brief": "Jewellery: one piece or set, photographed close on linen, velvet or a bust. Name the piece in src/content/jewellery.ts.",
+    "position": "50% 40%"
+  },
+  {
+    "id": "jewellery-02",
+    "ratio": "4:5",
+    "tone": "champagne",
+    "alt": "A gold bracelet of black four-leaf clover motifs laid on grey cloth",
+    "brief": "Jewellery: one piece or set, photographed close on linen, velvet or a bust. Name the piece in src/content/jewellery.ts."
+  },
+  {
+    "id": "jewellery-03",
+    "ratio": "4:5",
+    "tone": "linen",
+    "alt": "A gold bow pendant necklace and bow earrings in a black gift box",
+    "brief": "Jewellery: one piece or set, photographed close on linen, velvet or a bust. Name the piece in src/content/jewellery.ts.",
+    "position": "50% 55%"
+  },
+  {
+    "id": "jewellery-04",
+    "ratio": "4:5",
+    "tone": "sand",
+    "alt": "A gold butterfly necklace, butterfly drop earrings and a butterfly cuff",
+    "brief": "Jewellery: one piece or set, photographed close on linen, velvet or a bust. Name the piece in src/content/jewellery.ts."
+  },
+  {
+    "id": "jewellery-05",
+    "ratio": "4:5",
+    "tone": "champagne",
+    "alt": "A gold set with black flower motifs: necklace, studs, ring, bangle and bracelet",
+    "brief": "Jewellery: one piece or set, photographed close on linen, velvet or a bust. Name the piece in src/content/jewellery.ts.",
+    "position": "50% 55%"
+  }
+]

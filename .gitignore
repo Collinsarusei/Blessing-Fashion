@@ -1,0 +1,14 @@
+node_modules
+dist
+*.local
+.DS_Store
+# Client originals are large; keep them out of git unless you use LFS
+media-src/*
+!media-src/README.md
+
+# Moodboard / reference images: never published (may be third-party copyrighted)
+inspiration/
+
+# Design-preview conversions of the reference images above (never commit or publish)
+public/media/preview/
+src/content/preview-manifest.json
