@@ -129,6 +129,7 @@ export function Footer() {
         <div className="mt-16 flex flex-col gap-3 border-t border-ivory/12 py-6 text-[0.75rem] text-mist sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {year} {site.name}
+            {import.meta.env.VITE_DEMO === '1' && <span className="mt-1 block opacity-80">Design preview: sample photographs stand in until the studio's own are added.</span>}
           </p>
           <button className="label link-draw hit-area self-start text-ivory sm:self-auto" onClick={() => scrollTo(0)}>
             Back to top ↑

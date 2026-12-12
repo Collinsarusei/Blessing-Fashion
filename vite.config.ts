@@ -7,6 +7,14 @@ import { structuredData } from './src/config/structured-data.ts'
 import { heroLeadSizes } from './src/content/hero.ts'
 
 type Photo = { width: number; height: number; widths: number[] }
+
+/**
+ * Client demo build (`npm run build:demo` → dist-demo/): keeps the design-preview
+ * images so the client can judge the design before sending photographs. It is
+ * hidden from search engines, never canonical, and is deployed on its own
+ * (see README → "Client demo link"), never as the public site.
+ */
+const demo = process.env.VITE_DEMO === '1'
 const readJson = <T,>(path: string): T => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'))
 const readJsonOr = <T,>(path: string, fallback: T): T => (existsSync(new URL(path, import.meta.url)) ? readJson<T>(path) : fallback)
 
@@ -79,7 +87,7 @@ function seo(): Plugin {
     shareImageAlt: string
     locale: string
   }>('./src/config/seo.json')
-  const site = resolveSiteUrl(cfg.siteUrl)
+  const site = demo ? null : resolveSiteUrl(cfg.siteUrl)
   const abs = (path: string) => (site ? `${site}${path}` : path)
 
   const preview = previewImages()
@@ -112,6 +120,10 @@ function seo(): Plugin {
   return {
     name: 'seo',
     buildStart() {
+      if (demo) {
+        if (!preview.count) this.warn('Client demo: no design-preview images found. Run `npm run preview-images` first.')
+        return
+      }
       if (preview.count)
         this.warn(
           `DESIGN PREVIEW: ${preview.count} third-party reference images are standing in for placeholders. ` +
@@ -146,6 +158,7 @@ function seo(): Plugin {
         { tag: 'link', attrs: { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' }, injectTo: 'head' },
         { tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' }, injectTo: 'head' },
       ]
+      if (demo) tags.push(meta({ name: 'robots', content: 'noindex, nofollow, noimageindex' }))
       if (site) {
         tags.push(meta({ property: 'og:url', content: `${site}/` }))
         tags.push({ tag: 'link', attrs: { rel: 'canonical', href: `${site}/` }, injectTo: 'head' })
@@ -167,6 +180,16 @@ function seo(): Plugin {
       return tags
     },
     generateBundle() {
+      if (demo) {
+        // Kept out of search results; deployed from dist-demo/ as its own Vercel project
+        this.emitFile({ type: 'asset', fileName: 'robots.txt', source: 'User-agent: *\nDisallow: /\n' })
+        this.emitFile({
+          type: 'asset',
+          fileName: 'vercel.json',
+          source: JSON.stringify({ headers: [{ source: '/(.*)', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow, noimageindex' }] }] }, null, 2),
+        })
+        return
+      }
       this.emitFile({
         type: 'asset',
         fileName: 'robots.txt',

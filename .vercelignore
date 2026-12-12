@@ -10,5 +10,6 @@ src/content/preview-manifest.json
 # old build output and installed packages (Vercel installs its own)
 media-src/
 dist/
+dist-demo/
 node_modules/
 docs/

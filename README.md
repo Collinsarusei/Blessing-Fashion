@@ -173,6 +173,16 @@ Everything marked `PLACEHOLDER` lives in `src/content/*`. Contact details live i
 
 `.vercelignore` (and `.gitignore` for GitHub) keeps `inspiration/`, `public/media/preview/` and `src/content/preview-manifest.json` out of the upload, so the third-party design-preview images are never published: on Vercel those spots show Blessing's own photos or the drawn placeholders, whatever `preview-images.json` says. Do not upload a locally built `dist/` folder instead, as it may contain them.
 
+### Client demo link (sample photos, before the client's own arrive)
+
+A separate, unlisted copy for the client to review the design with the design-preview photographs. It is not the public site:
+
+```
+npm run demo              # builds dist-demo/ and puts it online; first time: create a NEW project, e.g. "blessing-preview"
+```
+
+Send the client the address it prints (`https://blessing-preview….vercel.app`). The demo is marked noindex (meta tag, `X-Robots-Tag` header, `robots.txt`) so search engines leave it out, the footer notes that sample photographs stand in, and `dist-demo/` is git-ignored so the images never reach GitHub. Delete the demo project in Vercel once her own photographs are on the real site.
+
 ## Not in this phase (see blueprint §2 / §6)
 
 Inner pages (`/collections/:slug`, `/atelier`, `/services`, `/bespoke`, `/contact`), React Router with static prerendering, and a CMS. The homepage is self-contained and the components (`Media`, `RevealText`, `Lightbox`, the content model) are built to be reused by those pages.
