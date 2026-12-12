@@ -124,11 +124,8 @@ function seo(): Plugin {
         if (!preview.count) this.warn('Client demo: no design-preview images found. Run `npm run preview-images` first.')
         return
       }
-      if (preview.count)
-        this.warn(
-          `DESIGN PREVIEW: ${preview.count} third-party reference images are standing in for placeholders. ` +
-            'They are not Blessing\'s work: do not deploy this build. Set "enabled": false in src/content/preview-images.json before launch.',
-        )
+      if (!preview.count)
+        this.warn('No client-approved photographs found: run `npm run preview-images`, or check "enabled" in src/content/preview-images.json.')
       if (!site)
         this.warn(
           'No site URL: share previews will have no image and there is no canonical URL or sitemap. ' +

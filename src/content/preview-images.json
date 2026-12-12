@@ -1,9 +1,8 @@
 {
   "//": [
-    "DESIGN PREVIEW ONLY. Reference images from /inspiration shown in place of the generated placeholders, so the site can be judged with real photography.",
-    "They are NOT Blessing's work (designer campaigns, stock and AI images) and must not be published. They carry a PLACEHOLDER label while showSetupHints is true (src/config/business.ts), and a real photograph processed with `npm run photos` always replaces them.",
-    "Set enabled to false (or delete this file's entries) before launch. Convert with `npm run preview-images`.",
-    "Per slot: file (in /inspiration), position (CSS object-position: the focal point the editorial crop keeps), alt (describes what the image actually shows); lookbook looks also take title and description, the caption shown while the preview image is in use."
+    "CLIENT-APPROVED PHOTOGRAPHS. Chosen by the client from Pinterest for the site's look; the originals are in /inspiration (kept local) and are published as WebP via `npm run preview-images`.",
+    "Do not replace them with stock images or placeholders. A photograph of Blessing's own work processed with `npm run photos` under the same slot id takes priority automatically.",
+    "Per slot: file (in /inspiration), position (CSS object-position: the focal point the editorial crop keeps), alt (describes what the image actually shows); lookbook looks also take title and description, the caption shown with the image."
   ],
   "enabled": true,
   "source": "inspiration",

@@ -12,7 +12,7 @@ npm run build        # typecheck + production build → dist/
 npm run preview      # serve the production build
 npm run photos       # process client photos from /media-src (see below)
 npm run placeholders # regenerate the temporary placeholder images
-npm run preview-images # design preview: moodboard images → WebP stand-ins (never deploy)
+npm run preview-images # client-approved photos in /inspiration → WebP in public/media/preview
 ```
 
 ---
@@ -136,13 +136,14 @@ With `showSetupHints: true` in `src/config/business.ts`, every temporary image c
 
 To add or remove portfolio looks, edit `looks.ts` and add matching slots to `media-slots.json`.
 
-### Design preview images (not for launch)
-To judge the layout with real photography before the client's own shoot, the moodboard in `/inspiration` can stand in for the placeholder art. **These are third-party reference photos, not Blessing's work: never deploy a build that uses them.**
+### Client-approved photographs
+The client chose the site's photography from Pinterest. These are approved design assets and are published on the site: **do not replace them with stock photos or placeholders.**
 
-- `src/content/preview-images.json` maps each slot id to one moodboard file, with its crop (`position`, CSS object-position) and alt text. Each photograph is used once; unused files are listed under `spare`.
-- `npm run preview-images` converts every file in `/inspiration` to WebP at 320–2400px (never larger than the original) with a blur-up preview, into `public/media/preview/`. Both that folder and `src/content/preview-manifest.json` are git-ignored, so a fresh checkout shows the generated placeholders.
-- Priority per slot: real photo (`npm run photos`), then preview image, then generated placeholder. The `PLACEHOLDER · <slot-id>` tag stays on every image that is not a real photo.
-- While previews are on, `npm run build` prints a **DESIGN PREVIEW** warning. To switch them off, set `"enabled": false` in `preview-images.json` and rebuild.
+- Originals: `/inspiration` (full size, kept local: git- and Vercel-ignored).
+- `src/content/preview-images.json` maps each slot id to one photo, with its crop (`position`, CSS object-position), alt text and, for lookbook looks, a caption. Unused photos are listed under `spare`.
+- `npm run preview-images` converts every photo to WebP at 320–2400px (never upscaled) with a blur-up preview, into `public/media/preview/` and `src/content/preview-manifest.json`. Both are committed and deployed. Re-run it after adding or changing a photo, then commit the output.
+- Priority per slot: a photo of Blessing's own work (`npm run photos`), then the client-approved photo, then the generated placeholder.
+- Full list of photos and where each is used: `docs/ASSET-INVENTORY.md`.
 
 ### Hero film (optional, recommended)
 Encode a 6–10s muted loop (H.264 MP4 under ~2.5 MB, optional WebM), place it in `public/media/video/`, and set `heroVideo` in `src/content/site.ts`. It replaces the first (Bridal) slide; visitors who prefer reduced motion see the still image.
@@ -158,7 +159,6 @@ Everything marked `PLACEHOLDER` lives in `src/content/*`. Contact details live i
 - [ ] Services list, timelines and pricing wording (`services.ts`, `process.ts`); remove Menswear if not offered
 - [ ] Portfolio titles, fabrics and stories (`looks.ts`), with client permission for every photo
 - [ ] All photographs processed via `npm run photos` (no `PLACEHOLDER` tags left)
-- [ ] **Design preview off:** `"enabled": false` in `src/content/preview-images.json`; the build no longer prints the DESIGN PREVIEW warning
 - [ ] **Site address:** set `siteUrl` in `src/config/seo.json` (or build with `SITE_URL=https://your-domain npm run build`; on Netlify and Vercel the production URL is picked up automatically). Without it, WhatsApp/Facebook share previews show no image, and there is no canonical URL or `sitemap.xml`. The build prints a warning while it is missing
 - [ ] `src/config/seo.json`: title, description, share text, and the Open Graph image `public/og-image.jpg` (replace with a real 1200×630 photo). Search-engine data (JSON-LD) is generated from `business.ts` and written into the page at build time
 - [ ] Logo: the "B" monogram in `ui/Monogram.tsx` is a typographic stand-in; swap for the client's mark if one exists
@@ -171,7 +171,7 @@ Everything marked `PLACEHOLDER` lives in `src/content/*`. Contact details live i
 - **Vercel CLI:** from this folder run `npx vercel` (first time: link a new project, accept the detected settings), then `npx vercel --prod`.
 - **GitHub:** push the project and import the repository at vercel.com/new. No settings to change.
 
-`.vercelignore` (and `.gitignore` for GitHub) keeps `inspiration/`, `public/media/preview/` and `src/content/preview-manifest.json` out of the upload, so the third-party design-preview images are never published: on Vercel those spots show Blessing's own photos or the drawn placeholders, whatever `preview-images.json` says. Do not upload a locally built `dist/` folder instead, as it may contain them.
+The client-approved photographs are deployed from their committed WebP copies in `public/media/preview/`. Only the full-size originals in `inspiration/` stay local (`.vercelignore`, `.gitignore`). Paths are case-sensitive on Vercel: keep slot `file` names in `preview-images.json` exactly as the files are named.
 
 ### Client demo link (sample photos, before the client's own arrive)
 

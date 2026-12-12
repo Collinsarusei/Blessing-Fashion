@@ -1,10 +1,8 @@
 # Never uploaded to Vercel.
-# Third-party reference images and their design-preview conversions: not
-# Blessing's work, must never be published. Without the preview manifest the
-# site falls back to her own photos and the generated placeholders by itself.
+# Full-size originals of the client-approved photographs. The site uses their
+# web-ready WebP copies in public/media/preview/ (made by `npm run preview-images`),
+# which ARE uploaded, so the originals stay local.
 inspiration/
-public/media/preview/
-src/content/preview-manifest.json
 
 # Local only: large originals (the processed versions are in public/media/photos),
 # old build output and installed packages (Vercel installs its own)

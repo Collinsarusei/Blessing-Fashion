@@ -6,12 +6,9 @@ dist
 media-src/*
 !media-src/README.md
 
-# Moodboard / reference images: never published (may be third-party copyrighted)
+# Full-size originals of the client-approved photographs (kept local; the site
+# uses the WebP copies in public/media/preview/, which are committed)
 inspiration/
-
-# Design-preview conversions of the reference images above (never commit or publish)
-public/media/preview/
-src/content/preview-manifest.json
 
 # Client demo build (contains the design-preview images): deploy only as the private demo, never commit
 dist-demo/

@@ -1,12 +1,11 @@
-// DESIGN PREVIEW: converts the reference images in /inspiration to responsive
-// WebP so they can stand in for the generated placeholders while the design is
-// reviewed. They are not Blessing's work and must not be published: see
-// src/content/preview-images.json and README → "Design preview images".
+// Converts the client-approved photographs in /inspiration to responsive WebP.
+// They are published on the site in place of the generated placeholders: see
+// src/content/preview-images.json and README → "Client-approved photographs".
 //
 // Usage: npm run preview-images
 //
-// Output: public/media/preview/<name>-<width>.webp  (git-ignored)
-//         src/content/preview-manifest.json          (git-ignored, read by <Media />)
+// Output: public/media/preview/<name>-<width>.webp  (committed, deployed)
+//         src/content/preview-manifest.json          (committed, read by <Media />)
 //
 // Quality: never upscaled. Each image gets the standard widths below its own
 // width, plus its full original width, at WebP quality 82.
