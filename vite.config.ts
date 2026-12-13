@@ -2,9 +2,14 @@ import { existsSync, readFileSync } from 'node:fs'
 import { defineConfig, type HtmlTagDescriptor, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
-import { whatsappDigits } from './src/config/business.ts'
+import { business, whatsappDigits } from './src/config/business.ts'
 import { structuredData } from './src/config/structured-data.ts'
 import { heroLeadSizes, heroLeadSlot } from './src/content/hero.ts'
+import { llmsTxt, robotsTxt, sitemapXml } from './src/config/robots.ts'
+import { site as brand } from './src/content/site.ts'
+import { services } from './src/content/services.ts'
+import { storeItems } from './src/content/store.ts'
+import { jewellery } from './src/content/jewellery.ts'
 
 type Photo = { width: number; height: number; widths: number[] }
 
@@ -188,18 +193,34 @@ function seo(): Plugin {
         })
         return
       }
+      // Search engines and AI crawlers: rules and lists in src/config/robots.ts
+      this.emitFile({ type: 'asset', fileName: 'robots.txt', source: robotsTxt(site) })
+      if (site) {
+        // The shop's own photographs (store and jewellery), largest JPEG of each, for image search
+        const photos = readJson<Record<string, Photo>>('./src/content/photo-manifest.json')
+        const images = [...storeItems.map((i) => i.slot), ...jewellery.map((j) => j.slot)]
+          .filter((slot) => photos[slot])
+          .map((slot) => `/media/photos/${slot}-${Math.max(...photos[slot].widths)}.jpg`)
+        this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemapXml(site, images) })
+      }
       this.emitFile({
         type: 'asset',
-        fileName: 'robots.txt',
-        source: `User-agent: *\nAllow: /\n${site ? `\nSitemap: ${site}/sitemap.xml\n` : ''}`,
+        fileName: 'llms.txt',
+        source: llmsTxt({
+          name: brand.name,
+          summary: `${cfg.description}${business.city ? ` Based in ${business.city}.` : ''}`,
+          site,
+          services: services.map((s) => ({ name: s.name, summary: s.summary })),
+          store: storeItems.map((i) => `${i.name}: ${i.description}`),
+          jewellery: jewellery.map((j) => `${j.name}: ${j.description}`),
+          contact: [
+            business.whatsapp && `WhatsApp: ${business.whatsapp}${whatsappDigits ? ` (https://wa.me/${whatsappDigits})` : ''}`,
+            business.phone && `Phone: ${business.phone}`,
+            business.email && `Email: ${business.email}`,
+            business.address && `Address: ${business.address.join(', ')}`,
+          ].filter((x): x is string => Boolean(x)),
+        }),
       })
-      if (site) {
-        this.emitFile({
-          type: 'asset',
-          fileName: 'sitemap.xml',
-          source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${site}/</loc><changefreq>monthly</changefreq></url>\n</urlset>\n`,
-        })
-      }
     },
   }
 }

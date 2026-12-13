@@ -165,6 +165,7 @@ Everything marked `PLACEHOLDER` lives in `src/content/*`. Contact details live i
 - [ ] Portfolio titles, fabrics and stories (`looks.ts`), with client permission for every photo
 - [ ] All photographs processed via `npm run photos` (no `PLACEHOLDER` tags left)
 - [ ] **Site address:** set `siteUrl` in `src/config/seo.json` (or build with `SITE_URL=https://your-domain npm run build`; on Netlify and Vercel the production URL is picked up automatically). Without it, WhatsApp/Facebook share previews show no image, and there is no canonical URL or `sitemap.xml`. The build prints a warning while it is missing
+- [ ] **Crawlers:** `src/config/robots.ts` writes `robots.txt` (search engines, AI search bots and AI training crawlers; set `allowAiTraining = false` to block training only), `sitemap.xml` (with the shop's own photos for image search; needs the site URL) and `llms.txt` (a summary for AI assistants, built from the site content). After launch, submit `https://<domain>/sitemap.xml` in Google Search Console and Bing Webmaster Tools
 - [ ] `src/config/seo.json`: title, description, share text, and the Open Graph image `public/og-image.jpg` (replace with a real 1200×630 photo). Search-engine data (JSON-LD) is generated from `business.ts` and written into the page at build time
 - [ ] Logo: the "B" monogram in `ui/Monogram.tsx` is a typographic stand-in; swap for the client's mark if one exists
 - [ ] Analytics: every WhatsApp CTA carries a `data-source` attribute ready for event tracking
