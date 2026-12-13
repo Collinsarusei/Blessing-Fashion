@@ -1,6 +1,6 @@
 {
   "//": "Search and social-sharing settings. Set siteUrl to the live address (e.g. https://www.yourdomain.com) once the site has a domain: it enables canonical URLs, absolute share-image URLs and sitemap.xml.",
-  "siteUrl": null,
+  "siteUrl": "https://www.blessingsfashions.com",
   "title": "Blessing Fashions and Tailoring | Bespoke Fashion, Bridal Party Wear & Jewellery",
   "description": "Made-to-measure bridal party and occasion wear, custom dresses, African fashion, menswear and alterations, plus jewellery and accessories to finish the look. Book or order on WhatsApp.",
   "shareTitle": "Blessing Fashions and Tailoring",
