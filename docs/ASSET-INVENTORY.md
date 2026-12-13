@@ -84,3 +84,40 @@ Generated 2026-12-12. All files present; none deleted, renamed or overwritten.
 - jewellery-05
 - menu-jewellery
 - service-jewellery
+
+## Update 2026-12-13: client's new photographs (no white models in these sections)
+
+Originals stay in `public/media/photos/` under the client's own file names; copies named after their slot are in `media-src/` and processed with `npm run photos`.
+
+| Client file | Slot | Section |
+|---|---|---|
+| casual wear.jpg | service-everyday | Offering: Everyday & Workwear |
+| fitting.jpg | service-alterations | Offering: Alterations & Restyling |
+| measure.jpg | process-measure | Process: Measure |
+| ruffled tulle ball gown.jpg | bridal-gown-01 | Lookbook: Bridal & Occasion Wear |
+| off-shoulder birdal gown.jpg | bridal-gown-02 | Lookbook: Bridal & Occasion Wear |
+| sequinned coloumn gown.jpg | occasion-01 | Lookbook: Bridal & Occasion Wear |
+| lace evening gown.jpg | occasion-02 | Lookbook: Bridal & Occasion Wear |
+| bothbrides1.png | bridal-pair-01 (new) | Lookbook: Bridal & Occasion Wear |
+| bothbrides2.png | bridal-pair-02 (new) | Lookbook: Bridal & Occasion Wear |
+| design$cloth.jpg | custom-dress-01 | Lookbook: Custom Dresses |
+| eveningwear.jpg | custom-dress-02 | Lookbook: Custom Dresses |
+| ivorylinen suit.png | casual-wear-01 | Lookbook: Casual Wear |
+| brideswoman&group.jpg | bridesmaids-01 (new) | Lookbook: Bridal Party |
+| bridesman&group.jpg | bridal-groups-01 (new) | Lookbook: Bridal Party |
+
+The Pinterest photos these replaced are moved to `spare` in `src/content/preview-images.json` (files kept in `inspiration/`).
+
+## Update 2026-12-13: hero and Process section (no white models)
+
+| Where | Now shows |
+|---|---|
+| Hero, Bridal slide | `menu-services` (hero9.jpeg), `service-bridal` (hero13.jpeg), `bridal-gown-02` (client's off-shoulder birdal gown.jpg). `hero-main` (collection16.jpeg) retired |
+| Hero, Evening slide | `occasion-02`, `occasion-01`, `custom-dress-02` (all client photos) |
+| Process: Consultation | atelier2.jpeg (also in the Atelier section) |
+| Process: Design & Cloth | client's design$cloth.jpg (also custom-dress-01) |
+| Process: Measure | client's measure.jpg |
+| Process: Fittings | client's fitting.jpg (also service-alterations) |
+| Process: The Reveal | hero5.jpeg |
+
+Retired: atelier5, collection11, atelier14, hero3 (moved to `spare`, files kept).

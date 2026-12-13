@@ -7,11 +7,6 @@
   "enabled": true,
   "source": "inspiration",
   "slots": {
-    "hero-main": {
-      "file": "collection16.jpeg",
-      "position": "46% 30%",
-      "alt": "A bride in an ivory off-shoulder lace gown lifting a sheer veil, seated against dark oxblood drapes"
-    },
     "founder-portrait": {
       "file": "atelier1.jpeg",
       "position": "38% 50%",
@@ -72,40 +67,10 @@
       "position": "50% 35%",
       "alt": "A fitted gown in blue African print with sculpted puff sleeves"
     },
-    "service-everyday": {
-      "file": "hero7.jpeg",
-      "position": "50% 30%",
-      "alt": "A champagne satin slip dress with a cowl neckline"
-    },
     "service-menswear": {
       "file": "male6.jpeg",
       "position": "50% 35%",
       "alt": "A man in a brown double-breasted suit standing in a book-lined room"
-    },
-    "process-consultation": {
-      "file": "atelier5.jpeg",
-      "position": "45% 50%",
-      "alt": "Two designers measuring ivory dress forms and taking notes"
-    },
-    "process-design": {
-      "file": "collection11.jpeg",
-      "position": "50% 40%",
-      "alt": "A silver sequinned column gown with a pale blue drape, among dress forms in a studio"
-    },
-    "process-measure": {
-      "file": "atelier8.jpeg",
-      "position": "60% 50%",
-      "alt": "A dressmaker measuring a bodice on a dress form in a busy workroom"
-    },
-    "process-fitting": {
-      "file": "atelier14.jpeg",
-      "position": "50% 55%",
-      "alt": "A tailor measuring the back of a green gown on a dress form"
-    },
-    "process-reveal": {
-      "file": "hero3.jpeg",
-      "position": "50% 40%",
-      "alt": "A black taffeta ball gown with a feather wrap against a stormy backdrop"
     },
     "interlude-cloth": {
       "file": "atelier13.jpeg",
@@ -177,20 +142,6 @@
       "position": "50% 50%",
       "alt": "An ivory ball gown on a photographic studio set"
     },
-    "bridal-gown-01": {
-      "file": "collection20.jpeg",
-      "position": "50% 45%",
-      "alt": "A ruffled ivory tulle ball gown with a cathedral veil against dark drapes",
-      "title": "Ruffled tulle ball gown",
-      "description": "An off-shoulder bodice of gathered satin opens into a cloud of ruffled tulle, worn with a cathedral-length veil."
-    },
-    "custom-dress-01": {
-      "file": "collection6.jpeg",
-      "position": "50% 40%",
-      "alt": "A pale blue one-shoulder mermaid dress in a panelled salon",
-      "title": "One-shoulder mermaid dress",
-      "description": "Powder-blue crepe with a sculpted bow at the shoulder; the column flares only below the knee."
-    },
     "african-fashion-01": {
       "file": "collection7.jpeg",
       "position": "50% 35%",
@@ -205,26 +156,12 @@
       "title": "On the dress form",
       "description": "A bodice measured and refined on the form, where a garment is taken in, let out or reshaped."
     },
-    "custom-dress-02": {
-      "file": "collection3.jpeg",
-      "position": "50% 30%",
-      "alt": "A blush beaded gown with a sheer draped neckline",
-      "title": "Beaded blush gown",
-      "description": "A blush gown with an allover beaded bodice and a sheer, draped neckline."
-    },
     "african-fashion-02": {
       "file": "collection1.jpeg",
       "position": "50% 50%",
       "alt": "A mermaid gown in teal and orange African print in a rose garden",
       "title": "Print mermaid gown",
       "description": "Teal and orange African print shaped into a fitted mermaid gown with a sweeping hem."
-    },
-    "occasion-01": {
-      "file": "collection14.jpeg",
-      "position": "50% 40%",
-      "alt": "A black sequinned column gown with a high slit in a pink salon",
-      "title": "Sequinned column gown",
-      "description": "Black sequins in one clean line from shoulder to floor, opened by a high slit."
     },
     "custom-dress-03": {
       "file": "collection18.jpeg",
@@ -240,25 +177,6 @@
       "title": "High-low print gown",
       "description": "Yellow and black African print in tiered ruffles, short at the front and sweeping at the back."
     },
-    "bridal-gown-02": {
-      "file": "collection13.jpeg",
-      "position": "50% 40%",
-      "alt": "An ivory off-shoulder bridal gown with a sweeping tulle train",
-      "title": "Off-shoulder bridal gown",
-      "description": "An ivory off-shoulder bodice with a sweeping tulle train."
-    },
-    "service-alterations": {
-      "file": "atelier6.jpeg",
-      "position": "58% 45%",
-      "alt": "A tailor in a navy suit adjusting ivory garments on dress forms"
-    },
-    "casual-wear-01": {
-      "file": "male3.jpeg",
-      "position": "50% 30%",
-      "alt": "A man in an ivory linen suit and open-collared shirt beneath palm trees",
-      "title": "Ivory linen suit",
-      "description": "An unstructured linen suit worn open over a linen shirt: tailoring made for warm days."
-    },
     "casual-wear-02": {
       "file": "male5.jpeg",
       "position": "50% 40%",
@@ -272,13 +190,6 @@
       "alt": "A groom in a black tuxedo and bow tie with ivory roses pinned from the lapel",
       "title": "The groom's tuxedo",
       "description": "Black tuxedo with satin lapels and bow tie, a cascade of ivory roses pinned from the lapel."
-    },
-    "occasion-02": {
-      "file": "collection19.jpeg",
-      "position": "50% 35%",
-      "alt": "A one-shoulder gown of black lace over a nude lining, on a white staircase",
-      "title": "Lace evening gown",
-      "description": "Black lace over a nude lining, cut on one shoulder and opened with a side slit."
     },
     "menswear-01": {
       "file": "male1.jpeg",
@@ -321,14 +232,38 @@
       "alt": "A man in a white mandarin-collar suit fastened with metal clasps",
       "title": "Mandarin-collar suit",
       "description": "White suiting with a stand collar, an asymmetric front and four silver clasp fastenings."
+    },
+    "process-consultation": {
+      "file": "atelier2.jpeg",
+      "position": "50% 40%",
+      "alt": "A dressmaker marking style lines on a black dress form at the studio table"
+    },
+    "process-reveal": {
+      "file": "hero5.jpeg",
+      "position": "50% 35%",
+      "alt": "A bride in a sculpted ivory gown holding a bouquet of white orchids in soft window light"
     }
   },
   "spare": {
-    "hero5.jpeg": "Unused: repeats the sculpted-ivory look already shown",
     "hero10.jpeg": "Unused: carries a magazine watermark",
     "collection4.jpeg": "Unused: too small (512px) for any slot",
     "collection9.jpeg": "Unused: repeats the tiered-bridal look already shown",
     "male9.jpg": "Unused: small (375px) and carries a shop badge",
-    "outfit2.jpg": "Unused: another label's name is printed on the mannequin"
+    "outfit2.jpg": "Unused: another label's name is printed on the mannequin",
+    "hero7.jpeg": "Retired from service-everyday: replaced by the client's new photograph (client asked to avoid white models dominating the site)",
+    "atelier6.jpeg": "Retired from service-alterations: replaced by the client's new photograph (client asked to avoid white models dominating the site)",
+    "atelier8.jpeg": "Retired from process-measure: replaced by the client's new photograph (client asked to avoid white models dominating the site)",
+    "collection20.jpeg": "Retired from bridal-gown-01: replaced by the client's new photograph (client asked to avoid white models dominating the site)",
+    "collection13.jpeg": "Retired from bridal-gown-02: replaced by the client's new photograph (client asked to avoid white models dominating the site)",
+    "collection14.jpeg": "Retired from occasion-01: replaced by the client's new photograph (client asked to avoid white models dominating the site)",
+    "collection19.jpeg": "Retired from occasion-02: replaced by the client's new photograph (client asked to avoid white models dominating the site)",
+    "collection6.jpeg": "Retired from custom-dress-01: replaced by the client's new photograph (client asked to avoid white models dominating the site)",
+    "collection3.jpeg": "Retired from custom-dress-02: replaced by the client's new photograph (client asked to avoid white models dominating the site)",
+    "male3.jpeg": "Retired from casual-wear-01: replaced by the client's new photograph (client asked to avoid white models dominating the site)",
+    "collection16.jpeg": "Retired from hero-main: the hero's Bridal slide now shows Black brides and the client's new photograph",
+    "atelier5.jpeg": "Retired from process-consultation: replaced so the Process section shows no white models (client request)",
+    "collection11.jpeg": "Retired from process-design: replaced so the Process section shows no white models (client request)",
+    "atelier14.jpeg": "Retired from process-fitting: replaced so the Process section shows no white models (client request)",
+    "hero3.jpeg": "Retired from process-reveal: replaced so the Process section shows no white models (client request)"
   }
 }

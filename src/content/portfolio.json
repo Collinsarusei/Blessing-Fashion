@@ -62,18 +62,25 @@
       "description": "A pair of pink satin dresses for two flower girls: pearl-beaded bodices, bows at the shoulder and crystal waistbands."
     },
     {
+      "photo": "bridesmaids-01",
+      "category": "bridal-party",
+      "title": "Bride with bridesmaids in navy",
+      "description": "A bride in an ivory lace mermaid gown and cathedral veil, framed by bridesmaids in navy satin dresses with off-shoulder necklines.",
+      "alt": "A bride in an ivory lace mermaid gown and cathedral veil, framed by bridesmaids in navy satin dresses with off-shoulder necklines."
+    },
+    {
+      "photo": "bridal-groups-01",
+      "category": "bridal-party",
+      "title": "Groomsmen and bridesmaids",
+      "description": "A coordinated bridal party: groomsmen in white tuxedos with ivory boutonnières, and bridesmaids in champagne satin around the bride.",
+      "alt": "A coordinated bridal party: groomsmen in white tuxedos with ivory boutonnières, and bridesmaids in champagne satin around the bride."
+    },
+    {
       "photo": "bridal-gown-01",
       "category": "bridal-occasion",
-      "title": "Bridal gown, full length",
-      "description": "Placeholder image. Replace with a customer-approved photograph of a finished bridal gown, worn or on a dress form, and describe its silhouette, cloth and finishing here.",
-      "ratio": "2:3",
-      "placeholderArt": {
-        "figures": [
-          "gown"
-        ],
-        "fabric": "ivory",
-        "backdrop": "linen"
-      }
+      "title": "Ruffled tulle ball gown",
+      "description": "A lilac-grey tulle ball gown on a dress form: an off-shoulder ruffled neckline over a fitted bodice, and a full skirt finished in deep tiers of ruffles.",
+      "alt": "A lilac-grey tulle ball gown on a dress form: an off-shoulder ruffled neckline over a fitted bodice, and a full skirt finished in deep tiers of ruffles."
     },
     {
       "photo": "african-fashion-04",
@@ -92,16 +99,9 @@
     {
       "photo": "custom-dress-01",
       "category": "custom-dresses",
-      "title": "Midi dress, cut to measure",
-      "description": "Placeholder image. Replace with a photograph of a made-to-measure dress and a short note on the design and the fitting.",
-      "ratio": "4:5",
-      "placeholderArt": {
-        "figures": [
-          "dress"
-        ],
-        "fabric": "wine",
-        "backdrop": "rose"
-      }
+      "title": "A bodice in the making",
+      "description": "A calico toile bodice marked with style lines and measurements, pinned over a lace skirt on the dress form: the stage where a custom dress is shaped to its wearer.",
+      "alt": "A calico toile bodice marked with style lines and measurements, pinned over a lace skirt on the dress form: the stage where a custom dress is shaped to its wearer."
     },
     {
       "photo": "african-fashion-01",
@@ -134,17 +134,9 @@
     {
       "photo": "casual-wear-01",
       "category": "casual-wear",
-      "title": "Shirt and wide trousers",
-      "description": "Placeholder image. Replace with a photograph of tailored everyday separates and describe the cloth and fit.",
-      "ratio": "4:5",
-      "placeholderArt": {
-        "figures": [
-          "set"
-        ],
-        "fabric": "champagne",
-        "fabric2": "ink",
-        "backdrop": "ivory"
-      }
+      "title": "Ivory linen suit",
+      "description": "An ivory three-piece suit: single-breasted jacket, waistcoat and straight trousers, worn with an open-collared shirt and white shoes.",
+      "alt": "An ivory three-piece suit: single-breasted jacket, waistcoat and straight trousers, worn with an open-collared shirt and white shoes."
     },
     {
       "photo": "bridal-party-01",
@@ -194,21 +186,9 @@
     {
       "photo": "custom-dress-02",
       "category": "custom-dresses",
-      "title": "Bodice detail",
-      "description": "Placeholder image. Close-up photographs show the craft: replace with a detail of a neckline, seam or hand finishing and describe the technique.",
-      "ratio": "1:1",
-      "placeholderArt": {
-        "figures": [
-          "dress"
-        ],
-        "fabric": "champagne",
-        "backdrop": "ivory",
-        "zoom": 2.6,
-        "focus": [
-          50,
-          34
-        ]
-      }
+      "title": "Black-and-ivory evening pair",
+      "description": "A black gown with an ivory drape and cut-out waist, made to match a black tuxedo with an ivory sash: a coordinated pair for an evening event.",
+      "alt": "A black gown with an ivory drape and cut-out waist, made to match a black tuxedo with an ivory sash: a coordinated pair for an evening event."
     },
     {
       "photo": "african-fashion-02",
@@ -241,16 +221,9 @@
     {
       "photo": "occasion-01",
       "category": "bridal-occasion",
-      "title": "Evening column dress",
-      "description": "Placeholder image. Replace with a photograph of an evening or occasion dress and describe the cloth and construction.",
-      "ratio": "3:4",
-      "placeholderArt": {
-        "figures": [
-          "column"
-        ],
-        "fabric": "ink",
-        "backdrop": "charcoal"
-      }
+      "title": "Sequinned column gown",
+      "description": "Two black sequinned column gowns with plunging necklines and sheer capes falling from the shoulders, finished with crystal detail at the neckline.",
+      "alt": "Two black sequinned column gowns with plunging necklines and sheer capes falling from the shoulders, finished with crystal detail at the neckline."
     },
     {
       "photo": "african-fashion-06",
@@ -287,15 +260,8 @@
       "photo": "occasion-02",
       "category": "bridal-occasion",
       "title": "Lace evening gown",
-      "description": "Placeholder image. Replace with a photograph of an evening gown and describe the lace, lining and cut.",
-      "ratio": "2:3",
-      "placeholderArt": {
-        "figures": [
-          "column"
-        ],
-        "fabric": "ink",
-        "backdrop": "linen"
-      }
+      "description": "A black mermaid evening gown of beaded lace over a nude lining, with a high neck, a sculpted ruffle at the hip and a long sheer cape.",
+      "alt": "A black mermaid evening gown of beaded lace over a nude lining, with a high neck, a sculpted ruffle at the hip and a long sheer cape."
     },
     {
       "photo": "menswear-03",
@@ -347,16 +313,23 @@
     {
       "photo": "bridal-gown-02",
       "category": "bridal-occasion",
-      "title": "Reception gown",
-      "description": "Placeholder image. Replace with a photograph of a reception or second-look dress and describe its design.",
-      "ratio": "4:5",
-      "placeholderArt": {
-        "figures": [
-          "gown"
-        ],
-        "fabric": "champagne",
-        "backdrop": "rose"
-      }
+      "title": "One-shoulder bridal gown",
+      "description": "An ivory one-shoulder bridal gown: sculpted fabric flowers at the shoulder, beaded appliqué down the bodice, a sheer cape and a skirt that cascades in soft ruffles.",
+      "alt": "An ivory one-shoulder bridal gown: sculpted fabric flowers at the shoulder, beaded appliqué down the bodice, a sheer cape and a skirt that cascades in soft ruffles."
+    },
+    {
+      "photo": "bridal-pair-01",
+      "category": "bridal-occasion",
+      "title": "Bride and groom in white",
+      "description": "A lace mermaid bridal gown with a cathedral veil, beside a white embroidered suit made to match it.",
+      "alt": "A lace mermaid bridal gown with a cathedral veil, beside a white embroidered suit made to match it."
+    },
+    {
+      "photo": "bridal-pair-02",
+      "category": "bridal-occasion",
+      "title": "Ivory ball gown and tuxedo",
+      "description": "An ivory lace ball gown with a long veil, paired with an ivory tuxedo with black satin lapels.",
+      "alt": "An ivory lace ball gown with a long veil, paired with an ivory tuxedo with black satin lapels."
     }
   ]
 }

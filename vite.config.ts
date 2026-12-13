@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { whatsappDigits } from './src/config/business.ts'
 import { structuredData } from './src/config/structured-data.ts'
-import { heroLeadSizes } from './src/content/hero.ts'
+import { heroLeadSizes, heroLeadSlot } from './src/content/hero.ts'
 
 type Photo = { width: number; height: number; widths: number[] }
 
@@ -94,14 +94,15 @@ function seo(): Plugin {
 
   // Same source <Media> will pick for the hero: real photo, design preview, then placeholder
   const heroTag = (): HtmlTagDescriptor | null => {
-    const photo = readJson<Record<string, Photo>>('./src/content/photo-manifest.json')['hero-main']
-    const placeholder = readJson<Record<string, Photo>>('./src/content/placeholder-manifest.json')['hero-main']
-    const draft = photo ? null : preview.get('hero-main')
+    const slot = heroLeadSlot
+    const photo = readJson<Record<string, Photo>>('./src/content/photo-manifest.json')[slot]
+    const placeholder = readJson<Record<string, Photo>>('./src/content/placeholder-manifest.json')[slot]
+    const draft = photo ? null : preview.get(slot)
     const srcset = photo
-      ? photo.widths.map((w) => `/media/photos/hero-main-${w}.avif ${w}w`)
+      ? photo.widths.map((w) => `/media/photos/${slot}-${w}.avif ${w}w`)
       : draft
         ? draft.widths.map((w) => `/media/preview/${draft.name}-${w}.webp ${w}w`)
-        : placeholder?.widths.map((w) => `/media/placeholders/hero-main-${w}.avif ${w}w`)
+        : placeholder?.widths.map((w) => `/media/placeholders/${slot}-${w}.avif ${w}w`)
     if (!srcset) return null
     return {
       tag: 'link',

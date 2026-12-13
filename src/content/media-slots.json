@@ -96,7 +96,7 @@
     "id": "service-everyday",
     "ratio": "3:4",
     "tone": "sand",
-    "alt": "Tailored everyday dress and workwear",
+    "alt": "A tan suede bomber jacket, black T-shirt, jeans and white trainers, laid out and worn",
     "brief": "Service: Everyday & Workwear. Tailored day dress, suit or two-piece."
   },
   {
@@ -110,7 +110,7 @@
     "id": "service-alterations",
     "ratio": "3:4",
     "tone": "champagne",
-    "alt": "A garment being altered on a dress form",
+    "alt": "Hands pinning the seams of an ivory bodice on a dress form",
     "brief": "Service: Alterations & Restyling. Garment being refitted, pins, chalk."
   },
   {
@@ -124,21 +124,21 @@
     "id": "process-design",
     "ratio": "4:5",
     "tone": "rose",
-    "alt": "Fabric swatches beside a fashion sketch",
+    "alt": "A calico toile bodice marked with style lines, pinned over a lace skirt on a dress form",
     "brief": "Process 2. Sketches and fabric swatches laid out."
   },
   {
     "id": "process-measure",
     "ratio": "4:5",
     "tone": "champagne",
-    "alt": "Measurements being taken by hand",
+    "alt": "Hands wrapping a yellow tape measure around a dress form",
     "brief": "Process 3. Measuring tape in use (shoulders or waist)."
   },
   {
     "id": "process-fitting",
     "ratio": "4:5",
     "tone": "ivory",
-    "alt": "A client at a fitting, the hem being pinned",
+    "alt": "Hands pinning the seams of an ivory bodice on a dress form",
     "brief": "Process 4. Fitting, pinning a hem in front of a mirror."
   },
   {
