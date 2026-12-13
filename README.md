@@ -27,11 +27,12 @@ npm run preview-images # client-approved photos in /inspiration → WebP in publ
 | 02 | The Atelier | `sections/Atelier` | Three layered photographs at different depths, then a drifting strip of details |
 | 03 | The Offering | `sections/Offering` | Typographic service index; a photo follows the cursor; rows open to details and a prefilled WhatsApp enquiry |
 | 04 | The Lookbook | `sections/Lookbook` + `Lightbox` | Lights dim; editorial spreads with category filters (Bridal Party first); full-screen look viewer |
-| 05 | The Jewellery | `sections/Jewellery` | One lead piece and two drifting columns; every piece opens a WhatsApp enquiry naming it |
-| 06 | The Process | `sections/Process` | Sticky photograph swaps with a veil while a gold thread draws down the five steps |
+| 05 | Our Store | `sections/Store` | Ready-made pieces from the shop in an even grid, filtered by Dresses / Girls & flower girls; every piece opens a WhatsApp order naming it. Content: `src/content/store.ts` |
+| 06 | The Jewellery | `sections/Jewellery` | One lead piece and two drifting columns; every piece opens a WhatsApp enquiry naming it |
+| 07 | The Process | `sections/Process` | Sticky photograph swaps with a veil while a gold thread draws down the five steps |
 | — | Interlude | `sections/Interlude` | Deep-parallax cloth and a single line |
-| 07 | In Their Words | `sections/Testimonials` | One voice at a time, set large, no autoplay |
-| 08 | Begin | `sections/Booking` | Four-question guided enquiry composes a WhatsApp message, previewed live |
+| 08 | In Their Words | `sections/Testimonials` | One voice at a time, set large, no autoplay |
+| 09 | Begin | `sections/Booking` | Four-question guided enquiry composes a WhatsApp message, previewed live |
 | — | Footer | `layout/Footer` | A vast wordmark rising from the bottom edge |
 
 Chapter numbers come from the order in `chapters` (`src/content/site.ts`); add or move a chapter there and every number follows.
@@ -119,6 +120,10 @@ Everything lives in **`src/content/portfolio.json`**. No component changes are n
 - **Add a category:** add `{ "id", "label", "description" }` to `categories`. Filters only show categories that have photographs.
 - **Remove or reorder:** delete or move items; the gallery shows them in file order.
 - **Bridal Party** (`flower-girl-01` to `04`) and all jewellery photos (`jewellery-01` to `05`, `service-jewellery`, `menu-jewellery`) are the client's own photographs, processed with `npm run photos`; they open the lookbook. The other 20 entries are **placeholders**, not client work. Each one shows a design-preview image (see below) or, without one, generated art (`placeholderArt`). The `description` of each entry is the brief for the real photograph; while a preview image is shown, its own caption from `preview-images.json` is used instead. Replace each with a real photo under the same `photo` name, write its title and description, and delete its `placeholderArt`. `npm run photos` lists those still waiting.
+
+## Our Store
+
+Ready-made pieces live in **`src/content/store.ts`** (slot, category, name, description), shown at `/#store`. Each gets an "Order on WhatsApp" link naming the piece. The shop photos `public/media/photos/original1–4.jpeg` are processed from `media-src/store-01…04.jpeg`; the flower-girl dresses reuse their lookbook photos. To add a piece: save its photo as `media-src/store-05.jpg`, add a `store-05` slot to `media-slots.json`, run `npm run photos`, and add an entry. No prices are shown until the client wants them.
 
 ## The Jewellery
 

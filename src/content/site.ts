@@ -24,6 +24,7 @@ const chapterList = [
   { id: 'atelier', title: 'The Atelier' },
   { id: 'services', title: 'The Offering' },
   { id: 'collection', title: 'The Lookbook' },
+  { id: 'store', title: 'Our Store' },
   { id: 'jewellery', title: 'The Jewellery' },
   { id: 'process', title: 'The Process' },
   { id: 'testimonials', title: 'In Their Words' },
@@ -44,6 +45,7 @@ export const chapterNum = (id: ChapterId) => chapters.find((c) => c.id === id)!.
 export const navLinks: { id: ChapterId; label: string }[] = [
   { id: 'services', label: 'Services' },
   { id: 'collection', label: 'Lookbook' },
+  { id: 'store', label: 'Our Store' },
   { id: 'jewellery', label: 'Jewellery' },
   { id: 'contact', label: 'Contact' },
 ]

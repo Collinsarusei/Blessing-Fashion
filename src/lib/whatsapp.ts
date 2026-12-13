@@ -20,5 +20,6 @@ export const messages = {
   general: () => `${hello}, I'd like to book an appointment.`,
   service: (service: string) => `${hello}, I'd like to enquire about ${service}.`,
   jewellery: (piece: string) => `${hello}, I'm interested in the ${piece} from your jewellery collection. Is it available?`,
+  store: (item: string) => `${hello}, I'm interested in the ${item} from your store. Is it available, and in which sizes?`,
   look: (title: string) => `${hello}, I saw "${title}" in your lookbook and would like something similar made for me.`,
 }

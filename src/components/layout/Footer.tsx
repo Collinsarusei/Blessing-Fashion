@@ -108,7 +108,7 @@ export function Footer() {
           <div className="col-span-2 md:col-span-2 lg:col-span-2">
             <p className="label mb-4 text-gold">Chapters</p>
             <ul className="space-y-1 text-caption [&_a]:inline-flex [&_a]:min-h-6 [&_a]:items-center">
-              {chapters.filter((c) => ['services', 'collection', 'jewellery', 'book', 'contact'].includes(c.id)).map((c) => (
+              {chapters.filter((c) => ['services', 'collection', 'store', 'jewellery', 'book', 'contact'].includes(c.id)).map((c) => (
                 <li key={c.id}>
                   <a
                     href={`#${c.id}`}

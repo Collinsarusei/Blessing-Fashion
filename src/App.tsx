@@ -13,6 +13,7 @@ import { Manifesto } from './components/sections/Manifesto'
 import { Atelier } from './components/sections/Atelier'
 import { Offering } from './components/sections/Offering'
 import { Lookbook } from './components/sections/Lookbook'
+import { Store } from './components/sections/Store'
 import { Jewellery } from './components/sections/Jewellery'
 import { Process } from './components/sections/Process'
 import { Interlude } from './components/sections/Interlude'
@@ -52,6 +53,7 @@ export default function App() {
         <Atelier />
         <Offering />
         <Lookbook />
+        <Store />
         <Jewellery />
         <Process />
         <Interlude />

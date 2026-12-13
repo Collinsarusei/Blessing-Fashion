@@ -262,6 +262,14 @@
     "brief": "Menu image beside 'The Jewellery'. Tall portrait."
   },
   {
+    "id": "menu-store",
+    "ratio": "3:5",
+    "tone": "sand",
+    "alt": "Matching emerald girls' dresses on child mannequins",
+    "brief": "Menu image beside 'Our Store'. Tall portrait.",
+    "position": "50% 55%"
+  },
+  {
     "id": "jewellery-01",
     "ratio": "4:5",
     "tone": "sand",
@@ -297,6 +305,38 @@
     "tone": "champagne",
     "alt": "A gold set with black flower motifs: necklace, studs, ring, bangle and bracelet",
     "brief": "Jewellery: one piece or set, photographed close on linen, velvet or a bust. Name the piece in src/content/jewellery.ts.",
+    "position": "50% 55%"
+  },
+  {
+    "id": "store-01",
+    "ratio": "3:4",
+    "tone": "rose",
+    "alt": "A row of fuchsia satin dresses with puffed sheer sleeves on mannequins in the shop",
+    "brief": "Our Store: a ready-made piece on a mannequin, photographed in the shop. Name it in src/content/store.ts.",
+    "position": "50% 40%"
+  },
+  {
+    "id": "store-02",
+    "ratio": "3:4",
+    "tone": "wine",
+    "alt": "Red floor-length gowns with wrap necklines and sheer sleeves on mannequins in the shop",
+    "brief": "Our Store: a ready-made piece on a mannequin, photographed in the shop. Name it in src/content/store.ts.",
+    "position": "50% 35%"
+  },
+  {
+    "id": "store-03",
+    "ratio": "3:4",
+    "tone": "ivory",
+    "alt": "A girl's white dotted-tulle dress with a ruffled neckline and full skirt",
+    "brief": "Our Store: a ready-made piece on a mannequin, photographed in the shop. Name it in src/content/store.ts.",
+    "position": "50% 45%"
+  },
+  {
+    "id": "store-04",
+    "ratio": "3:4",
+    "tone": "sand",
+    "alt": "Two matching emerald girls' dresses with lace bodices on child mannequins outside the shop",
+    "brief": "Our Store: a ready-made piece on a mannequin, photographed in the shop. Name it in src/content/store.ts.",
     "position": "50% 55%"
   }
 ]
