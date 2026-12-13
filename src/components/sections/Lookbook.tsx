@@ -19,7 +19,7 @@ import type { ViewerItem } from './Lightbox'
 const Lightbox = lazy(() => import('./Lightbox').then((m) => ({ default: m.Lightbox })))
 
 /** Photographs per page before "Show more" */
-const PAGE = 9
+const PAGE = 12
 
 /** On phones the single column breathes: widths and alignment alternate */
 const phoneRhythm = ['w-full', 'ml-auto w-[82%]', 'w-[88%]', 'ml-auto w-[74%]', 'w-full', 'w-[80%]']
