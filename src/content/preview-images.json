@@ -12,16 +12,6 @@
       "position": "38% 50%",
       "alt": "Hands guiding ivory cloth beneath the needle of a sewing machine"
     },
-    "atelier-table": {
-      "file": "atelier2.jpeg",
-      "position": "50% 45%",
-      "alt": "A dressmaker marking style lines on a black dress form at the studio table"
-    },
-    "atelier-pinning": {
-      "file": "atelier11.jpeg",
-      "position": "48% 50%",
-      "alt": "A designer measuring a dress form, fashion sketches pinned to the wall behind"
-    },
     "atelier-chalk": {
       "file": "atelier3.jpeg",
       "position": "30% 50%",
@@ -233,11 +223,6 @@
       "title": "Mandarin-collar suit",
       "description": "White suiting with a stand collar, an asymmetric front and four silver clasp fastenings."
     },
-    "process-consultation": {
-      "file": "atelier2.jpeg",
-      "position": "50% 40%",
-      "alt": "A dressmaker marking style lines on a black dress form at the studio table"
-    },
     "process-reveal": {
       "file": "hero5.jpeg",
       "position": "50% 35%",
@@ -264,6 +249,8 @@
     "atelier5.jpeg": "Retired from process-consultation: replaced so the Process section shows no white models (client request)",
     "collection11.jpeg": "Retired from process-design: replaced so the Process section shows no white models (client request)",
     "atelier14.jpeg": "Retired from process-fitting: replaced so the Process section shows no white models (client request)",
-    "hero3.jpeg": "Retired from process-reveal: replaced so the Process section shows no white models (client request)"
+    "hero3.jpeg": "Retired from process-reveal: replaced so the Process section shows no white models (client request)",
+    "atelier2.jpeg": "Retired from process-consultation: replaced by the client's own photograph (Black designers, African mood)",
+    "atelier11.jpeg": "Retired from atelier-pinning: replaced by the client's own photograph (Black designers, African mood)"
   }
 }

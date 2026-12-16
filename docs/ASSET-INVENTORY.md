@@ -121,3 +121,17 @@ The Pinterest photos these replaced are moved to `spare` in `src/content/preview
 | Process: The Reveal | hero5.jpeg |
 
 Retired: atelier5, collection11, atelier14, hero3 (moved to `spare`, files kept).
+
+## Update 2026-12-16: African mood (Atelier), gowns in Lookbook and Store
+
+| Client file | Slot | Where |
+|---|---|---|
+| fig2real.jpg | atelier-table, process-consultation | Atelier "Fig. 02 — The design table"; Process: Consultation |
+| fig2.1real.jpg | atelier-pinning | Atelier, overlapping photo |
+| marmaid.jpg | mermaid-01 | Lookbook (Bridal & Occasion) + Store (Mermaid gowns) |
+| marmaid1.jpg | mermaid-02 | Lookbook + Store |
+| marmaid2.jpg | mermaid-03 | Lookbook + Store |
+| marmaid3.jpg | mermaid-04 | Lookbook + Store |
+| cindarella1.jpg | cinderella-01 | Lookbook (Bridal Party) + Store (Girls & flower girls) |
+
+Retired: atelier2, atelier11 (moved to `spare`, files kept).

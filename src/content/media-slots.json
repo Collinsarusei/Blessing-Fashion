@@ -19,15 +19,17 @@
     "id": "atelier-table",
     "ratio": "2:3",
     "tone": "champagne",
-    "alt": "The founder cutting cloth at the atelier table",
-    "brief": "Atelier, tall. Founder at work at the cutting table, scissors through cloth, shot from slightly above."
+    "alt": "A smiling designer in an African-print headwrap taking notes beside a dress form in matching ankara",
+    "brief": "Atelier, tall. Founder at work at the cutting table, scissors through cloth, shot from slightly above.",
+    "position": "50% 30%"
   },
   {
     "id": "atelier-pinning",
     "ratio": "4:5",
     "tone": "ivory",
-    "alt": "Hands pinning a bodice on a dress form",
-    "brief": "Atelier, overlapping image. Close-up of hands pinning a bodice on a dress form."
+    "alt": "A tailor in black lace with a tape measure and shears at the cutting table",
+    "brief": "Atelier, overlapping image. Close-up of hands pinning a bodice on a dress form.",
+    "position": "50% 30%"
   },
   {
     "id": "atelier-chalk",
@@ -117,8 +119,9 @@
     "id": "process-consultation",
     "ratio": "4:5",
     "tone": "sand",
-    "alt": "A consultation over sketches and swatches",
-    "brief": "Process 1. Consultation, client and founder talking over a sketchbook."
+    "alt": "A designer in an African-print headwrap taking notes beside a dress form in ankara",
+    "brief": "Process 1. Consultation, client and founder talking over a sketchbook.",
+    "position": "50% 30%"
   },
   {
     "id": "process-design",

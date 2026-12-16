@@ -9,6 +9,7 @@ export type StoreCategory = { id: string; label: string }
 
 export const storeCategories: StoreCategory[] = [
   { id: 'dresses', label: 'Dresses' },
+  { id: 'gowns', label: 'Mermaid gowns' },
   { id: 'girls', label: 'Girls & flower girls' },
 ]
 
@@ -20,7 +21,7 @@ export type StoreItem = {
 }
 
 export const storeIntro =
-  'Ready-made pieces from the shop floor, from party dresses to flower-girl gowns. Ask about sizes and availability on WhatsApp, or visit to try them on.'
+  'Ready-made pieces from the shop floor, from party dresses and mermaid gowns to flower-girl gowns. Ask about sizes and availability on WhatsApp, or visit to try them on.'
 
 export const storeItems: StoreItem[] = [
   {
@@ -36,6 +37,30 @@ export const storeItems: StoreItem[] = [
     description: 'A floor-length red gown with a wrap V-neckline and sheer sleeves.',
   },
   {
+    slot: 'mermaid-01',
+    category: 'gowns',
+    name: 'Red off-shoulder mermaid gown',
+    description: 'Draped off-shoulder bodice, ruffled flowers at the shoulders, a high slit and a sweeping train.',
+  },
+  {
+    slot: 'mermaid-02',
+    category: 'gowns',
+    name: 'Ombré beaded mermaid gown',
+    description: 'Deep purple shading to blush, beaded throughout, with cascading ruffled tiers at the hem.',
+  },
+  {
+    slot: 'mermaid-03',
+    category: 'gowns',
+    name: 'Wine mermaid gown with cape',
+    description: 'Wine-red satin and lace with a high neck, a sheer cape and a hem of fabric roses.',
+  },
+  {
+    slot: 'mermaid-04',
+    category: 'gowns',
+    name: 'Ivory mermaid gown, gold cape',
+    description: 'Ivory bridal mermaid gown with gold embroidery and a sheer gold-edged cape.',
+  },
+  {
     slot: 'store-03',
     category: 'girls',
     name: 'White tulle girl’s dress',
@@ -46,6 +71,12 @@ export const storeItems: StoreItem[] = [
     category: 'girls',
     name: 'Emerald girls’ dresses',
     description: 'Matching emerald dresses with lace bodices, fringed sleeves and pleated skirts.',
+  },
+  {
+    slot: 'cinderella-01',
+    category: 'girls',
+    name: 'Cinderella ball gown',
+    description: 'Powder-blue satin with a neckline of fabric roses and a full, layered skirt.',
   },
   {
     slot: 'flower-girl-01',

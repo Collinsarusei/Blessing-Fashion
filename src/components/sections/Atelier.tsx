@@ -73,7 +73,7 @@ export function Atelier() {
         <div className="relative col-span-4 md:col-span-8 lg:col-span-7">
           <div className="group -ml-[var(--page-margin)] w-[82%] md:w-[66%] lg:w-[72%]">
             <Media slot="atelier-table" reveal parallax={6} zoom sizes="(min-width: 1024px) 42vw, 80vw" />
-            <p className="label mt-4 pl-[var(--page-margin)] text-stone">Fig. 02 — The cutting table</p>
+            <p className="label mt-4 pl-[var(--page-margin)] text-stone">Fig. 02 — The design table</p>
           </div>
           <div data-depth="14" className="absolute -bottom-[12%] right-0 w-[48%] md:w-[40%] lg:w-[44%]">
             <div className="bg-linen p-2 md:p-3">
