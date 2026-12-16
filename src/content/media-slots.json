@@ -119,9 +119,9 @@
     "id": "process-consultation",
     "ratio": "4:5",
     "tone": "sand",
-    "alt": "A designer in an African-print headwrap taking notes beside a dress form in ankara",
+    "alt": "A beaded ivory mermaid gown with a high neck and long sleeves on a showroom mannequin",
     "brief": "Process 1. Consultation, client and founder talking over a sketchbook.",
-    "position": "50% 30%"
+    "position": "50% 35%"
   },
   {
     "id": "process-design",
@@ -148,8 +148,9 @@
     "id": "process-reveal",
     "ratio": "4:5",
     "tone": "ink",
-    "alt": "The finished garment revealed",
-    "brief": "Process 5. The reveal, client seeing themselves in the finished piece."
+    "alt": "A bride in a finished beaded ivory gown with a sweeping overskirt, standing before carved wooden doors",
+    "brief": "Process 5. The reveal, client seeing themselves in the finished piece.",
+    "position": "50% 30%"
   },
   {
     "id": "interlude-cloth",

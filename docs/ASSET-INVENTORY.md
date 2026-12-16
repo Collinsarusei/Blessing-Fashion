@@ -135,3 +135,13 @@ Retired: atelier5, collection11, atelier14, hero3 (moved to `spare`, files kept)
 | cindarella1.jpg | cinderella-01 | Lookbook (Bridal Party) + Store (Girls & flower girls) |
 
 Retired: atelier2, atelier11 (moved to `spare`, files kept).
+
+## Update 2026-12-16: Process section without repeated photos
+
+| Step | Now shows |
+|---|---|
+| Consultation | client's brideswoman2.jpg (was fig2real, which repeated Atelier Fig. 02) |
+| The Reveal | client's brideswoman 1.jpg (hero5.jpeg moved to `spare`) |
+| Design & Cloth | design$cloth.jpg, now only here: `custom-dress-01` removed from the Lookbook (its original kept in `media-src/unused/`) |
+
+Still shared: `fitting.jpg` (Process: Fittings and Offering: Alterations), until another fitting photo is supplied.
